@@ -1,5 +1,5 @@
 server:
-  port: 8081
+  port: 8080
 app:
   mail:
     enabled: false             # no mail is sent in development
